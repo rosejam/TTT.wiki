@@ -22,3 +22,5 @@ def get_benchmark_returns(symbol):
 
     ...
 ```
+
+참조: https://duzi077.tistory.com/320
