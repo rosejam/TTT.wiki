@@ -23,3 +23,5 @@ def get_benchmark_returns(symbol, first_date, last_date):
 data = get_benchmark_returns(symbol, first_date, last_date)
 ...
 ```
+
+참조: https://wikidocs.net/60664
