@@ -87,6 +87,53 @@ import firebase from 'firebase';
 
 
 
+### 로그인 여부
+
+`src/layout/MainNavBar.vue`
+
+```
+  ...
+  
+  computed: {
+    logined() {
+      console.log(firebase.auth().currentUser);
+      firebase.auth().onAuthStateChanged(user => {
+        if(user) {
+          this.userLogined = true;
+        }
+        else {
+          this.userLogined = false;
+        }
+      })
+    }
+  },
+  
+  ...
+```
+
+
+
+### 로그아웃
+
+`src/layout/MainNavBar.vue`
+
+```
+  ...
+  
+  methods: {
+    logout() {
+      firebase.auth().signOut()
+              .then(() => {
+                this.$router.replace("/");
+              });
+    }
+  },
+  
+  ...
+```
+
+
+
 ### 결과
 
 ##### 회원가입 창
